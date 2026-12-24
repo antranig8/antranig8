@@ -31,7 +31,7 @@
 AI-powered programming education platform. Users enter a learning goal, receive a generated skill tree, and progress through lessons, quizzes, and coding challenges.
 
 - Built adaptive quizzes and skill-tree progression using Groq-powered AI generation
-- Reduced quiz generation time from ~2 min to **under 20 s** and skill-tree generation from ~1 min to **under 10 s**
+- With a teammate, reduced quiz generation time from ~2 min to **under 20 s**
 - Integrated [Piston](https://github.com/engineer-man/piston) for live code execution
 - Implemented authentication, saved plans, and progress tracking with Supabase
 - **Stack:** React, FastAPI, Supabase, Groq, Vercel
@@ -47,7 +47,7 @@ Personal finance backend that imports, normalizes, and will analyze transaction 
 - Modular CSV import system that automatically selects the correct parser for each institution's format
 - Normalizes debit and credit transactions into a single standardized model
 - SHA-256-based duplicate detection and transaction classification
-- Validation and error handling covered by **168 passing Pytest tests**
+- Validation and error handling covered by **222 passing Pytest unit tests**
 - Architected to support future analytics and multi-account aggregation
 - **Stack:** Python, Pytest
 
@@ -61,4 +61,4 @@ Personal finance backend that imports, normalizes, and will analyze transaction 
 
 **Frameworks & Tools**
 
-![Frameworks and Tools](https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,supabase,docker,linux,git,github,vercel)
+![Frameworks and Tools](https://skillicons.dev/icons?i=react,nodejs,fastapi,supabase,linux,git,github,vercel)
